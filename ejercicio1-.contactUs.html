@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | Our Fruits Shop</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <style>
+      body {
+        min-height: 100vh;
+      }
+
+      .navbar-end > .navbar-item:hover,
+      .navbar-end > .navbar-item:focus-visible {
+        background-color: #fafafa;
+      }
+
+      .input,
+      .textarea {
+        border: 0;
+        border-bottom: 1px solid #b5b5b5;
+        box-shadow: none;
+      }
+
+      .input:focus,
+      .textarea:focus {
+        box-shadow: none;
+      }
+
+      .input::placeholder,
+      .textarea::placeholder {
+        color: #b5b5b5;
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body class="has-background-white has-text-black">
+    <header>
+      <nav class="navbar container is-fluid px-4 has-background-white" aria-label="Main navigation">
+        <div class="navbar-brand">
+          <a class="navbar-item p-0 has-background-white" href="index.html#home" aria-label="Bulma home">
+            <img class="mr-2" src="https://bulma.io/assets/brand/Bulma%20Icon.svg" alt="" width="32" height="32">
+            <img src="https://bulma.io/assets/brand/Bulma%20Wordmark.svg" alt="Bulma" width="84" height="32">
+          </a>
+        </div>
+        <div class="navbar-menu is-active">
+          <div class="navbar-end">
+            <a class="navbar-item has-text-black" href="index.html#home">Home</a>
+            <a class="navbar-item has-text-black" href="index.html#fruits">Fruits</a>
+            <a class="navbar-item has-text-black" href="index.html#services">Services</a>
+            <a class="navbar-item has-text-black" href="#contactus">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contactus" class="section container is-fluid">
+      <div class="columns is-vcentered is-variable is-3">
+        <section class="column is-5" aria-labelledby="contact-title">
+          <h1 id="contact-title" class="title is-1 has-text-black">Contact Us</h1>
+          <form>
+            <div class="field">
+              <div class="control">
+                <input class="input has-background-white" id="name" name="name" type="text" placeholder="Name" aria-label="Name">
+              </div>
+            </div>
+            <div class="field">
+              <div class="control">
+                <input class="input has-background-white" id="phone" name="phone" type="tel" placeholder="Phone Number" aria-label="Phone Number">
+              </div>
+            </div>
+            <div class="field">
+              <div class="control">
+                <input class="input has-background-white" id="email" name="email" type="email" placeholder="Email" aria-label="Email">
+              </div>
+            </div>
+            <div class="field">
+              <div class="control">
+                <textarea class="textarea has-background-white" id="message" name="message" placeholder="Message" aria-label="Message"></textarea>
+              </div>
+            </div>
+          </form>
+        </section>
+        <div class="column is-7">
+          <div class="columns is-mobile is-gapless is-justify-content-flex-end">
+            <figure class="column is-narrow">
+              <img class="is-fullwidth" src="../assets/orange-dish.png" alt="Plato de naranjas">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
+

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Usar codificación de caracteres UTF-8. -->
+    <meta charset="utf-8">
+
+    <!-- Bulma necesita una etiqueta meta viewport adaptable. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Puedes usar el título que quieras. -->
+    <title>Demo of Bulma CSS</title>
+
+    <!-- Usa Bulma obteniendo el archivo mediante CDN o, si lo prefieres, descargándolo. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    
+     <!-- 
+      ## Font Awesome ##
+
+      Queremos usar iconos de Font Awesome con Bulma, así que los cargamos aquí.
+      Es opcional: puedes prescindir de los iconos o usar los tuyos.
+    -->
+    <script defer src="https://use.fontawesome.com/releases/v5.0.0/js/all.js"></script>
+
+    <style>
+      body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .navbar-end > .navbar-item:hover,
+      .navbar-end > .navbar-item:focus-visible {
+        background-color: #fafafa;
+      }
+
+      .shop-visual {
+        position: relative;
+      }
+
+      .shop-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      @media screen and (max-width: 768px) {
+        .shop-visual {
+          min-height: 18rem;
+        }
+      }
+    </style>
+  </head>
+  <body class="has-background-white has-text-black">
+    <header>
+      <nav class="navbar container is-fluid px-4 has-background-white" aria-label="Main navigation">
+        <div class="navbar-brand">
+          <a class="navbar-item p-0 has-background-white" href="#home" aria-label="Bulma home">
+            <img class="mr-2" src="https://bulma.io/assets/brand/Bulma%20Icon.svg" alt="" width="32" height="32">
+            <img src="https://bulma.io/assets/brand/Bulma%20Wordmark.svg" alt="Bulma" width="84" height="32">
+          </a>
+        </div>
+        <div id="main-navigation" class="navbar-menu is-active">
+          <div class="navbar-end">
+            <a class="navbar-item has-text-black" href="#home">Home</a>
+            <a class="navbar-item has-text-black" href="#fruits">Fruits</a>
+            <a class="navbar-item has-text-black" href="#services">Services</a>
+            <a class="navbar-item has-text-black" href="ejercicio1-.contactUs.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home" class="section container is-fluid shop-main">
+      <div class="columns">
+        <section id="services" class="column is-half is-flex is-flex-direction-column is-justify-content-center" aria-labelledby="shop-title">
+          <h1 id="shop-title" class="title is-1 has-text-black">Welcome to Our Fruits Shop</h1>
+          <p class="content has-text-black">
+            Fresh, seasonal fruit delivered to your door.<br>
+            Choose delicious produce from local growers.<br>
+            Order online and enjoy nature's best.
+          </p>
+          <div class="buttons mt-5">
+            <a class="button is-danger" href="#fruits">SHOP NOW</a>
+            <a class="button is-black" href="ejercicio1-.contactUs.html">CONTACT US</a>
+          </div>
+        </section>
+        <figure id="fruits" class="column is-half shop-visual">
+          <img
+            class="shop-image is-fullwidth"
+            src="../assets/slide-img.png"
+            alt="Una selección colorida de fruta fresca"
+          >
+        </figure>
+      </div>
+    </main>
+
+  </body>
+</html>
